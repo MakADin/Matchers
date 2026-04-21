@@ -1,0 +1,36 @@
+{
+  "name": "matchers",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/MakADin/Matchers#readme",
+  "bugs": {
+    "url": "https://github.com/MakADin/Matchers/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MakADin/Matchers.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "lint": "prettier --write . && eslint .",
+    "test": "jest",
+    "coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.6",
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.2",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.2.1",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.5.0",
+    "jest": "^30.3.0",
+    "prettier": "^3.8.3"
+  },
+  "dependencies": {
+    "core-js": "^3.49.0"
+  }
+}
